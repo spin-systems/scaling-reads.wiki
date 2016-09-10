@@ -81,3 +81,12 @@ Dynamical systems are about change with time: derivatives
 - subsets to which things converge as time goes to infinity
 
 - attracting fixed points are 1 kind of attractor, there are 3 other kinds
+
+- basin of attraction: metaphor for water flow over terrain
+  - consider then meaning of: flood, water table
+  - "what do you think will happen to a rain drop that falls exactly on that basin boundary?"
+
+- "overshoot" which grows as the value of `r` grows [while `x_0` initial condition fixed]
+  - fixed point moves, transient lengths differ (takes longer with greater `r`, i.e. convergence takes longer)
+  - 'overshoot' gets more pronounced: orbit is still converging to a fixed point, but in oscillatory fashion cf. 1-sided
+    - like if you push down on hood of car and it bounces before settling
