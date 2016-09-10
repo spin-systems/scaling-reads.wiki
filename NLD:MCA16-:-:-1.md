@@ -43,3 +43,22 @@ Dynamical systems are about change with time: derivatives
 
 ## 2 - Maps and difference equations
 
+- Maps are systems that operate in discrete time
+  - time proceeds in clicks
+  - modelled with difference equation
+- Flows are continuous time systems
+- This distinction may be new to you: flow is e.g. pendulum, dynamic that operates continuously in time and space
+  - imagine shining strobe light at pendulum
+  - strobe is a map: time only exists in dynamical sys at discrete intervals
+  - doesn't make sense to ask what state of sys is in between samples
+  - monthly interval statistics e.g., or low fps video
+- study maps first: their dynamics are representative: a good example of what can happen in NLD systems, but the math is a lot easier
+- most NLD courses take this path for that reason
+  - circle back around ideas with flows
+- the map is a mathematical operator that take current state and tells what next is
+- f is the map in `x_n+1 = f(x_n)`
+- iterates of map converge to a fixed point of the map in a cosine map
+- the logistic map: `x_n+1 = Rx_n(1-x_n)`
+- `x` = state, `n` = time, `r` = parameter
+  - very simple population model (x is like 'the ratio of foxes to rabbits in back yard)
+- changing r value (e.g. hunger of foxes, birthrate of rabbits) understandably changes the end result (stabilisation of fixed point)
