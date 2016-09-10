@@ -30,3 +30,12 @@ Dynamical systems are about change with time: derivatives
 - field dates back to Henri Poincaré in late 19C, but really got going in 1960s with Ed Lorentz's paper, [Deterministic Nonperiodic Flow](http://eaps4.mit.edu/research/Lorenz/Deterministic_63.pdf)
   - first to notice patterns of chaos, and sensitivity of evolution of those patterns
 - in 70s, paper by Li and York was first to use word 'chaos' in conjunction with this behaviour ([Period Three Implies Chaos](http://www.its.caltech.edu/~matilde/LiYorke.pdf))
+- in 70s and 80s the 'chaos cabal' at U Cal and Santa Cruz got very interested in NLD, approached with 'beating roulette' (modelling ball on roulette wheel), after which really took off
+
+- imagine dropping wood chip on eddy in creek
+- patches trace out swirl of water in eddy
+- weather is NL and chaotic, small changes ⇒ large effect (sensitive dependence on initial effects)
+- marine invert's use chaotic mixing, used in car fuel injection design etc
+- driven nonlinear oscillators show it e.g. pendulum, heart (normally periodic, ventricular fibrillation is chaotic state), fireflies
+- lots in classical mechanics, from 3 body problem to how black holes move around each other
+
