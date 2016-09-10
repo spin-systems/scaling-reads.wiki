@@ -39,3 +39,7 @@ Dynamical systems are about change with time: derivatives
 - driven nonlinear oscillators show it e.g. pendulum, heart (normally periodic, ventricular fibrillation is chaotic state), fireflies
 - lots in classical mechanics, from 3 body problem to how black holes move around each other
 
+**Do not email course staff - many thousands of students !**
+
+## 2 - Maps and difference equations
+
