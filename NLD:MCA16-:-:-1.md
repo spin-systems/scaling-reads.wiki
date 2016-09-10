@@ -90,3 +90,36 @@ Dynamical systems are about change with time: derivatives
   - fixed point moves, transient lengths differ (takes longer with greater `r`, i.e. convergence takes longer)
   - 'overshoot' gets more pronounced: orbit is still converging to a fixed point, but in oscillatory fashion cf. 1-sided
     - like if you push down on hood of car and it bounces before settling
+
+## 4: Parameters and bifurcations
+
+- exploring what happens to attractors in dynamics of logistic map as parameter `r` changes
+- if you continue to raise `r`, in one of the cases which showed oscillatory behaviour in the transient section up to the convergence at a fixed point, you observe the oscillation's 2 sides appearing very tightly bunched, though close enough that they appear to be converging on a fixed point still
+- raising `r` yet further, there is a clear splitting of these two lines, to what appear to be separate and almost parallel lines: convergence seems to have disappeared
+
+- there are several types of attractors, and this is another one
+- a _periodic orbit_, or a limit cycle (synonyms)
+- the period is 2, an _attractive periodic orbit_
+
+- note that a map is a discrete time system, so lines between the points are not appropriate
+  - time makes no sense between iterates. can't think about what it might mean to be `x` of 0.5: it does not exist
+
+- raising `r` further: 2-cycle no longer exists, converged to a 4-cycle
+  - also a limit cycle/periodic orbit (period 4) 
+
+- changes, from fixed point to 2-cycle and 2-cycle to 4-cycle, with changes to r parameter are called bifurcations
+- english definition suggests "forking in 2" but mathematics use is more general: means that there's been a change in the _topology_ of the attractor
+- a bifurcation is a _qualitative_ change in the attractor
+  - not just that the fixed point moves, but that it vanishes, or that the period of a periodic orbit changes
+  - `r` is a logistic parameter in the bifurcation map: affects dynamics in a fundamental way, causing those qualitative changes
+- continuing to increase parameter, there's no seeming pattern in the values: no convergence, not to a fixed point not to the periodic orbit.
+  - longer plot: no seeming orbit
+  - the patterns starting to see are a chaotic attractor (a.k.a. strange attractors)
+
+- varying the initial conditions, the trajectory always converged to the same attractor: it does that here [with a chaotic attractor] too, but it can be hard to see in a time-domain plot like this.
+- __the points are tracing out the same subset of states but in a different order__
+
+(!!!)
+
+- ...
+  - it's kind of like dropping a wood chip into an eddy. if you drop a wood chip in different parts the wood chip will trace out the same structure but in a different order
