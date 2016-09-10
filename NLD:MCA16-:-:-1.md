@@ -75,3 +75,9 @@ Dynamical systems are about change with time: derivatives
   - fixed point = asymptote
 - technically fixed point is a state of the system that doesn't move under the influence of the dynamics
   - i.e. the fixed point to which the logistic map orbit converges is an "attracting" fixed point
+- "states that don't move under influence of dynamics" as definition of fixed points captures both stable (attracting) and unstable (repelling) attractors
+
+- dynamical systems have several different kinds of asymptotic behaviours
+- subsets to which things converge as time goes to infinity
+
+- attracting fixed points are 1 kind of attractor, there are 3 other kinds
