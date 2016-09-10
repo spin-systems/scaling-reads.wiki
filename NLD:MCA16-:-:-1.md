@@ -61,4 +61,17 @@ Dynamical systems are about change with time: derivatives
 - the logistic map: `x_n+1 = Rx_n(1-x_n)`
 - `x` = state, `n` = time, `r` = parameter
   - very simple population model (x is like 'the ratio of foxes to rabbits in back yard)
+- note passage thru 'transient' state to fixed point [convergence]
 - changing r value (e.g. hunger of foxes, birthrate of rabbits) understandably changes the end result (stabilisation of fixed point)
+
+## 3 - Transients and attractors
+
+- recall: progression of iterates converging to asymptote
+- for different values of x_0 and parameter r
+- the notion of a progression of iterates, x_0, x_1 and so on is called an orbit or a trajectory of the dynamical system
+- an orbit or a trajectory is a sequence of values of the state variables of the system
+  - a logisttic map has 1 state variable, x, other systems may have >1 state variable e.g. pendulum (position and velocity of both bobs of the pendulum in order to say what state it's in
+  - the starting value of state variable is called initial condition
+  - fixed point = asymptote
+- technically fixed point is a state of the system that doesn't move under the influence of the dynamics
+  - i.e. the fixed point to which the logistic map orbit converges is an "attracting" fixed point
