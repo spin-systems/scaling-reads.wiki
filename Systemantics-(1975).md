@@ -1,4 +1,7 @@
 ```
+
+-(NB: _Parts Formatted Like This_ are as such in the text)
+
 -##Preface
 
 -##Introduction
@@ -87,4 +90,49 @@
 -..a person wants a freshly picked apple, which systems will never provide ("the system has other goals and other people in mind")
 -,as well as quality/taste, most of the cost is going to middlemen
 -..this could well be ascribed to the environmental issues of consumerism, an inherent "undesired part" of products which would be avoided in the original description of what is desired (to suggest otherwise is to suggest that it's unavoidable, which is obviously nonsensical)
+
+-##VI. Inside Systems
+
+-that systems don't do what they purport and people don't carry out the functions ascribed lends "an air of unreality to the entire operation of a large system"
+-.."an unreal atmosphere" with effects on the people involved
+
+-_Things Are What They Are Reported To Be._
+-_The Real World Is What Is Reported To The System…_
+-,_…If It Isn't Official, It Hasn't Happened._
+-"the message is the medium"
+-.._A System Is No Better Than Its Sensory Organs_
+
+-"The __coefficient of fiction__", ratio of reality failing to reach the relevant administrative officer to reality presented to the system
+-,positive feedback competes with reality for input into the system
+-,"in practice removing the last shred of reality from the sensory input becomes increasingly difficult"
+-_The Bigger The System, The Narrower And More Specialized The Interface With Individuals._
+-,in very large systems the relationship is not with the individual but [their data] "or some other paper phantom"
+-as sensory deprivation produces hallucination, analogously immersion in large systems (e.g. governmental) with removal of this individual awareness leads to "an altered mental state that results in various bizarre malfunctions, recognizable to us but not to the people in the system"
+-.."Functionary's Fault" is defined as "a complex set of malfunctions induced in a Systems-person by the System itself, and primarily attributable to sensory deprivation."
+-.,subtypes include:
+-:_Functionary's pride_
+-..described by Shakespeare as "the insolence of office",
+-.,"a kind of mania of self-esteem" induced by titles and illusion of power
+-.,not due to inherent vice or maladministration, but the operation of _"Things Are What They Are Reported To Be"_ on the officeholder
+-,:_Hireling's hypnosis_
+-.."a trance-like state", suspension of normal mentality from membership within a system.
+
+-distinguishing 'delusion systems' vs. 'systems delusions'
+-,people share a _delusion system_, and both become victims of a _systems delusion_,
+-,systems delusions being the delusion systems universal in our world, e.g.:
+-:_Manager's mirage_
+-..belief that some event ("an outcome") was caused by the operation of the system
+-.,e.g. the public school system being thought responsible for literary works because it taught authors to write
+-.,"similarly the NIH is credited with the major biomedical advances of the past generation, since it _funded the research_."
+-.,_The System Takes Credit (For What Would Have Happened Anyway)._
+-,:Orwell's inversion
+-..confusion of input and output
+-.,e.g. confusion of research papers and publicity pamphlets on curing cancer (input) with the goal (output)
+
+-_Systems Attract Systems People_
+-However _a priori_ guesses of what traits are fostered by a given system are likely to be wrong
+-,and not necessarily conducive to successful operation of the system itself
+-..e.g. "qualities necessary to be elected president do not include the ability to run the country"
+-"Systems people" not only includes those adapted to success within the system but those specialised to allow them to thrive at the expense of the system (i.e. to parasitise it)
+-,the Egyptians had the courage to provide the radical remedy: "a dual bureaucracy in which each job was represented twice, once by the honorary officeholder, once by the actual executive."
 ```
