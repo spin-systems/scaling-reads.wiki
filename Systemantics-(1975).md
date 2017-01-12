@@ -1,6 +1,6 @@
 ```
 
--(NB: _Parts Formatted Like This_ are as such in the text)
+-(NB: _Parts Formatted Like This_ are as such in the text, generally indicate 'axioms')
 
 -##Preface
 
@@ -135,4 +135,50 @@
 -..e.g. "qualities necessary to be elected president do not include the ability to run the country"
 -"Systems people" not only includes those adapted to success within the system but those specialised to allow them to thrive at the expense of the system (i.e. to parasitise it)
 -,the Egyptians had the courage to provide the radical remedy: "a dual bureaucracy in which each job was represented twice, once by the honorary officeholder, once by the actual executive."
+-..see (e.g.?) [Vizier (Ancient Egypt)](https://en.wikipedia.org/wiki/Vizier_(Ancient_Egypt)) to the pharaoh
+
+-##VI. Elementary Systems-Functions
+
+-“I never ruled Russia. Ten thousand clerks ruled Russia!” — Czar Alexander, on his deathbed
+-_Big Systems Either Work On Their Own Or They Don't. If They Don't, You Can't Make Them._
+-_Pushing On The System Doesn't Help._
+-_Even Trying To Be Helpful Is A Delicate And Dangerous Undertaking._
+
+-_A Simple System May Or May Not Work._
+-"simple systems that work are rare and precious additions to the armamentarium of human technology"
+-..they often possess attributes of instability requiring special skill in operation
+
+-a complex system that works evolved from a simple system that worked,
+-,and cannot be designed from scratch - it requires a simple starting system that works
+-unknown mechanism from one to the other, "area offers potential for first-rate research"
+
+-## VIII. Advanced Systems-Functions
+
+-malfunction and even nonfunction may be undetectable in complex systems
+-the larger the system (quoting Churchman 1968):
+-:the more the parts interact,
+-,:the more difficult it is to understand environmental constraints,
+-,:the more obscure becomes the problem of what resources should be made available,
+-,:and deepest of all, the more difficult becomes the problem of the legitimate values of the system.
+
+-Newtonian law of inertia as applied to systems,
+-,_A System That Performs A Certain Function Or Operates In A Certain Way Will Continue To Operate In That Way Regardless Of The Need Or Of Changed Conditions._
+-,e.g. the US [Selective Service System](https://en.wikipedia.org/wiki/Selective_Service_System) continued to register young men for the draft long after the draft had ended.
+-,in such cases it is certain that the system is acting in pursuit of 'inner goals'
+-_Systems Develop Inner Goals Of Their Own The Instant They Come Into Being._
+-.."powerfully", "axiomatically clear" that "intrasystem goals come first"
+
+-distinguishes the stated __purpose__ of the system ("goal" of designer/manager) from built-in __function__ (what the system really does) from the __goals__ of the system itself
+-,in an ideal world differences between these would be trivial but they ain't...
+-"Prior to and underlying any other Goal, the System has a blind, instinctive urge to _maintain itself_"
+-.._The System Behaves As If It Has A Will To Live_
+-.,(non-teleological formulation)
+-statements like "what's good for General Motors is good for the country" reflect the systems bias of the authors (managers, political leaders, and other "Systems-persons")
+-..may be "momentarily accurate" but cannot be "generally correct in any logical or scientific sense"
+-_What's Good For General Systemantics Is Good For The Country._
+
+-##IX. Systems-Failure (Theory Of Errors)
+
+-
+
 ```
