@@ -44,4 +44,47 @@
 -,"They not only persist, they grow...and as they grow they encroach"
 -_The System Itself Tends To Grow At 5 to 6 % Per Annum_
 -_Systems Tend To Expand to Fill The Known Universe_
+-,that they encroach means they encounter "various inhibitory forces"
+-..example of DIY moving factory/manufacturer work into the home/onto the consumer
+-.,"The system simply prefers to encroach"
+
+-##III. The Mysterious Ways Of Systems
+
+-unintended consequences, unexpected by 'designers' (some examples given are not really 'designed')
+-a system might be knowable in all its implications but not once outside of its thinker's head
+-..people, hardware etc. (the "real world" cannot be known by "mortals")
+-_A Large System, Produced By Expanding The Dimensions Of A Smaller System, Does Not Behave Like The Smaller System._
+
+-##IV. Feedback
+
+-Le Chatelier's Principle is a general principle,
+-,_Systems Get In The Way._
+-,_The System Always Kicks Back._
+-,_Systems Tend To Oppose Their Own Proper Functions._
+
+-"Administrative Encirclement" leads to "Goals and Objectives mania"
+-..goals may be required to be given that reflect well on an institution
+-.,true goals may not be permitted to be stated
+-.,requested goals may be irrelevant and even harmful to pursue/display
+
+-positive feedback only encourages the system's tendency to _"Expand To Fill The Known Universe"_
+
+-##V. Functionary's Falsity and the Operational Fallacy
+
+-"Company executives may call themselves shipbuilders, but... they are not in any concrete sense building ships. In cold fact, a SYSTEM is building ships, and the SYSTEM is the shipbuilder."
+-_People In Systems Do Not Do What The System Says They Are Doing."
+-,the real world function of a king... is to fight off usurpers? presidents, to plan for the next election?
+-"The __operational fallacy__ is merely the Systems-analogue of __functionary's falsity__."
+-.."the system itself does not do what it says it is doing"
+-.,_The Function Performed By A System Is Not Operationally Identical To The Function Of The Same Name Performed By A Man. In General, A Function Performed By A Larger System Is Not Operationally Identical To The Function Of The Same Name As Performed By A Smaller System._
+-,_The Function (Or Product) Is Defined By The Systems-Operations That Occur In Its Performance Or Manufacture._
+
+-distinction of "nonsystems approach" to a fresh apple (picking off a tree) vs. small system (grocer from local farm) vs. large system (artificial ripening and transport in varying conditions to a supermarket),
+-,notes that the product is not the same (e.g. in texture) in each case
+-,"Presumably, Plato had a plentiful supply of fresh apples in season and didn't have to worry about particulars."
+
+-"Most of the things humans desire are nonsystems things."
+-..a person wants a freshly picked apple, which systems will never provide ("the system has other goals and other people in mind")
+-,as well as quality/taste, most of the cost is going to middlemen
+-..this could well be ascribed to the environmental issues of consumerism, an inherent "undesired part" of products which would be avoided in the original description of what is desired (to suggest otherwise is to suggest that it's unavoidable, which is obviously nonsensical)
 ```
